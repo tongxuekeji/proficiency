@@ -2,6 +2,8 @@
 
 Minecraft 模组：把「挖矿 / 战斗 / 炼药 / 伐木」变成可成长的技能数值，等级上限 10000 级，每到一个里程碑给一次实打实的加成。
 
+**反馈 QQ 群：513109460**
+
 ## 下载
 
 | Minecraft | 加载器 | 文件名 |
@@ -46,4 +48,5 @@ MIT License，详见 [LICENSE](LICENSE)。
 
 ## 反馈
 
-有问题或建议请开 [Issue](https://github.com/tongxuekeji/proficiency/issues)。
+- QQ 群：**513109460**（问题、建议、整合包兼容都可以在群里说）
+- 或直接开 [Issue](https://github.com/tongxuekeji/proficiency/issues)
